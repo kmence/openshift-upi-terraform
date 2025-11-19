@@ -1,0 +1,29 @@
+# === Terraform ===
+# Ignore les fichiers générés automatiquement
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+
+# Plans Terraform
+*.tfplan
+*.tfplan.*
+
+# Variables sensibles
+terraform.tfvars
+*.auto.tfvars
+
+# Fichiers overrides locaux
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Logs
+*.log
+
+# === Éditeurs ===
+# VS Code
+.vscode/
+*.code-workspace
